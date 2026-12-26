@@ -1,0 +1,60 @@
+[Script Info]
+Title: OTW Ala Indonesia
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,58,&H00FFFFFF,&H0000FFFF,&H00120F18,&HAA0A0810,-1,0,0,0,100,100,0,0,1,6,3,2,70,70,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.88,Default,,0,0,0,,Di Indonesia,
+Dialogue: 0,0:00:01.30,0:00:03.73,Default,,0,0,0,,"OTW" itu bukan\Nberarti lagi di jalan.
+Dialogue: 0,0:00:04.17,0:00:05.90,Default,,0,0,0,,Itu cuma bahasa halus dari:
+Dialogue: 0,0:00:06.33,0:00:06.59,Default,,0,0,0,,"Sori,
+Dialogue: 0,0:00:06.84,0:00:08.84,Default,,0,0,0,,gua baru sadar\Nkita ada janji."
+Dialogue: 0,0:00:09.22,0:00:11.05,Default,,0,0,0,,Malam Minggu jam tujuh,
+Dialogue: 0,0:00:11.28,0:00:13.23,Default,,0,0,0,,Riko janjian ngopi\Nsama Dani di warkop.
+Dialogue: 0,0:00:13.96,0:00:14.90,Default,,0,0,0,,Lagi scroll HP,
+Dialogue: 0,0:00:15.30,0:00:15.79,Default,,0,0,0,,masuk chat:
+Dialogue: 0,0:00:16.54,0:00:17.42,Default,,0,0,0,,"Bro, di mana?"
+Dialogue: 0,0:00:18.18,0:00:19.00,Default,,0,0,0,,Tanpa dosa,
+Dialogue: 0,0:00:19.29,0:00:20.03,Default,,0,0,0,,Riko bales:
+Dialogue: 0,0:00:20.59,0:00:22.48,Default,,0,0,0,,"OTW nih, bentar lagi nyampe."
+Dialogue: 0,0:00:22.80,0:00:24.43,Default,,0,0,0,,Padahal aslinya,
+Dialogue: 0,0:00:24.64,0:00:26.27,Default,,0,0,0,,dia masih koloran di kasur.
+Dialogue: 0,0:00:26.58,0:00:27.57,Default,,0,0,0,,Baju belum milih,
+Dialogue: 0,0:00:27.86,0:00:29.59,Default,,0,0,0,,kunci motor entah di mana.
+Dialogue: 0,0:00:30.50,0:00:31.23,Default,,0,0,0,,Detik itu juga,
+Dialogue: 0,0:00:31.52,0:00:32.40,Default,,0,0,0,,mode panik aktif.
+Dialogue: 0,0:00:32.87,0:00:33.70,Default,,0,0,0,,Nggak sempat mandi—
+Dialogue: 0,0:00:33.70,0:00:34.59,Default,,0,0,0,,cukup cuci muka,
+Dialogue: 0,0:00:34.73,0:00:37.36,Default,,0,0,0,,sikat gigi, sama semprot\Nparfum lima kali.
+Dialogue: 0,0:00:38.12,0:00:40.08,Default,,0,0,0,,Sambil loncat-loncat\Npakai kaus kaki sebelah,
+Dialogue: 0,0:00:40.33,0:00:40.77,Default,,0,0,0,,dia nge-chat:
+Dialogue: 0,0:00:41.32,0:00:42.69,Default,,0,0,0,,"Macet banget\Nnih, lampu merah."
+Dialogue: 0,0:00:43.71,0:00:44.85,Default,,0,0,0,,Lima menit kemudian,
+Dialogue: 0,0:00:45.11,0:00:46.50,Default,,0,0,0,,baru manasin motor di teras,
+Dialogue: 0,0:00:46.72,0:00:47.67,Default,,0,0,0,,dia nekat kirim update:
+Dialogue: 0,0:00:48.37,0:00:49.85,Default,,0,0,0,,"Aman, udah\Nkelihatan warkopnya."
+Dialogue: 0,0:00:50.40,0:00:52.48,Default,,0,0,0,,Padahal keluar gang aja belum.
+Dialogue: 0,0:00:52.96,0:00:53.88,Default,,0,0,0,,Sampai warkop,
+Dialogue: 0,0:00:54.23,0:00:55.50,Default,,0,0,0,,Riko lari ngos-ngosan,
+Dialogue: 0,0:00:55.78,0:00:56.84,Default,,0,0,0,,siap pasang muka melas.
+Dialogue: 0,0:00:57.59,0:00:58.30,Default,,0,0,0,,Tapi pas masuk...
+Dialogue: 0,0:00:58.95,0:01:00.96,Default,,0,0,0,,meja mereka kosong.
+Dialogue: 0,0:01:01.72,0:01:02.35,Default,,0,0,0,,Riko langsung nge-chat:
+Dialogue: 0,0:01:02.83,0:01:02.99,Default,,0,0,0,,"Bro,
+Dialogue: 0,0:01:03.39,0:01:03.89,Default,,0,0,0,,lu di mana?"
+Dialogue: 0,0:01:04.66,0:01:05.67,Default,,0,0,0,,Dani malah video call.
+Dialogue: 0,0:01:05.91,0:01:06.21,Default,,0,0,0,,Di layar,
+Dialogue: 0,0:01:06.34,0:01:10.01,Default,,0,0,0,,dia lagi santai pakai kolor\Ndi kasur sambil makan mi—
+Dialogue: 0,0:01:10.52,0:01:11.75,Default,,0,0,0,,tapi background-nya\Nfoto warkop,
+Dialogue: 0,0:01:12.07,0:01:13.01,Default,,0,0,0,,kepalanya pakai helm.
+Dialogue: 0,0:01:13.42,0:01:14.45,Default,,0,0,0,,"Udah di meja nih bro,
+Dialogue: 0,0:01:14.94,0:01:17.33,Default,,0,0,0,,lagi pesenin kopi lu."

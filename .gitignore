@@ -1,0 +1,12 @@
+node_modules
+frames/
+out/
+stills/
+__pycache__/
+*.pyc
+music.wav
+sfx.wav
+voice.wav
+mix.wav
+*.tmp
+.DS_Store

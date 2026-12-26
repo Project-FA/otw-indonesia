@@ -1,0 +1,54 @@
+# Shot Plan — "OTW" Ala Indonesia (77.33 s / 2320 frames @ 30 fps)
+
+**Total frames:** 2320 (`0..2319`)  
+**Color Direction:** Warm-contrast Indonesian night — warm tungsten yellow (`#ffbe55`) in bedroom/warkop vs deep indigo-blue night (`#0d1630`) on street/gang, exploding into crimson panic red (`#ff2e3b`) during panic mode.  
+**Audio sync:** 100% derived from DP silence alignment on `voice.wav` (`work/dp_align/phrases.json`). Music stops completely at **f1768 (58.95 s)** on `"meja mereka kosong."` with a low dramatic sting.
+
+## 6 Distinct 3D Stage Zones
+1. **Zone 1 — Jalanan / Lampu Merah** (`x = 0, z = 0`)
+2. **Zone 2 — Kamar Riko** (`x = 60, z = 0`)
+3. **Zone 3 — Wastafel / Kamar Mandi** (`x = 120, z = 0`)
+4. **Zone 4 — Teras & Gang RT 04** (`x = -60, z = 0`)
+5. **Zone 5 — Interior Warkop "WARKOP MAS BUDI"** (`x = 0, z = -80`)
+6. **Zone 6 — Kamar Dani (with tilted taped Warkop photo poster)** (`x = -60, z = -80`)
+
+## Shot List (24 shots, phrase-locked)
+
+| # | Frames | Audio Line | Zone | Shot Type / Angle | Light | Characters / Pose / Expr | Props / FX / Overlay | SFX Cue |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 0–125 | Di Indonesia, "OTW" itu bukan berarti lagi di jalan. | Z1 Jalanan | Wide Establishing (high-to-street glide, orbiting past traffic light) | `nightStreet` | Riko (helm) idle? No — empty idling night intersection + traffic light red glowing + passing headlight streak | Traffic light RED, wet road sheen, neon "OTW" diegetic sign vibe? No, keep pure night street + distant scooters | Night city hum, distant scooter pass |
+| 2 | 125–205 | Itu cuma bahasa halus dari: "Sori, | Z2 Kamar Riko | Medium Push-In (3/4 front-left) | `roomWarm` | `riko_kolor` on bed scrolling phone, startled `shock_wide` head whip, sweat pop | Bed, pillow, wall clock 19:00, warm desk lamp | Record scratch / comical boing |
+| 3 | 205–276 | gua baru sadar kita ada janji." | Z2 Kamar Riko | Tight Close-Up (fov 30, subtle roll) | `roomWarm` | `riko_kolor` palm-to-cheek `panic`, giant eyes, sweat drops | Phone glows blue on face, clock ticks | Gulp + cartoon blink pop |
+| 4 | 276–338 | Malam Minggu jam tujuh, | Z2 Kamar Riko | Insert Close-Up (wall clock + nightstand) | `roomWarm` | Clock hands clearly at 7:00 PM glowing under warm bulb, camera tilts slightly | Calendar "SABTU" diegetic note, warm wall shadows | Clock tick-tock x3 |
+| 5 | 338–418 | Riko janjian ngopi sama Dani di warkop. | Z5 Warkop | Wide Establishing (outside-in glide toward glowing warkop) | `warkopWarm` | Empty warm table + 2 coffee cups? No — inviting empty wooden table waiting, steam motif, warm tungsten glow | Sign "WARKOP MAS BUDI", sachet strips, stools | Acoustic café warm chord, subtle street |
+| 6 | 418–496 | Lagi scroll HP, masuk chat: | Z2 Kamar Riko | OTS (over Riko's shoulder toward glowing phone & bed wall) | `roomWarm` | `riko_kolor` lounging carefree `smug`/`grin_big`, lazy thumb scroll | Subtle glow pulse on phone | UI notif ping |
+| 7 | 496–545 | "Bro, di mana?" | Z2 Kamar Riko | Tight Close-Up (fov 30, reaction + punch-in) | `roomWarm` | `riko_kolor` eyes widen `shock`, phone jumps up slightly | Chat overlay top-safe: `Dani: "Bro, di mana?"` | Crisp WhatsApp-style pop ping + comedic bass pluck |
+| 8 | 545–618 | Tanpa dosa, Riko bales: | Z2 Kamar Riko | Low-Angle Medium (upward cheeky angle) | `roomWarm` | `riko_kolor` shameless `smug` grin, thumbs typing furiously | Phone glow, smug sparkles | Fast playful keyboard taps |
+| 9 | 618–684 | "OTW nih, bentar lagi nyampe." | Z2 Kamar Riko | Medium Push-Out (revealing messy room context) | `roomWarm` | `riko_kolor` lying flat totally unbothered, one foot raised waving | Chat overlay: `Riko: "OTW nih, bentar lagi nyampe." ✓✓` | Sent swoosh chime |
+| 10 | 684–797 | Padahal aslinya, dia masih koloran di kasur. | Z2 Kamar Riko | High-Angle Wide (overhead diagonal crane down) | `roomWarm` | `riko_kolor` sprawled on bed in singlet & kolor, scratching belly (`belly` pose) | Messy blanket, slippers scattered, shirt pile | Comical slide whistle down + cricket |
+| 11 | 797–915 | Baju belum milih, kunci motor entah di mana. | Z2 Kamar Riko | Whip-Pan Medium (wardrobe -> floor clutter) | `roomWarm` | `riko_kolor` frantic searching `reach`/`up`, flying shirt/sock chaos! | Wardrobe ajar, flying cartoon `?` marks, pillow puff | Rummage foley + rapid pops |
+| 12 | 915–986 | Detik itu juga, mode panik aktif. | Z2 Kamar Riko | Low-Angle Dramatic Dutch Roll (fov 34, kick!) | `panicRed` | `riko_kolor` FULL `scream` panic, both arms thrown up, huge sweat spray, red strobe rim! | Red alarm strobe glow, radial panic vignette | Alarm siren sting + bass boom + whip! |
+| 13 | 986–1060 | Nggak sempat mandi—cukup cuci muka, sikat gigi, | Z3 Wastafel | Medium Side-3/4 (energetic handheld sway) | `bathPanic` | `riko_kolor` hunched at sink brushing teeth wildly, foam bubbles flying, water splashing! | Sink, mirror, faucet stream, toothbrush foam puffs | Splash + frantic scrubbing |
+| 14 | 1060–1144 | sama semprot parfum lima kali. | Z3 Wastafel | Tight Close-Up + Roll (rapid rhythm kicks x5!) | `bathPanic` | `riko_kolor` spraying perfume directly at chest/face 5 rapid times, squinting `squint` | Perfume bottle + 5 giant translucent spray clouds | 5x crisp pssht! spray hits |
+| 15 | 1144–1239 | Sambil loncat-loncat pakai kaus kaki sebelah, dia nge-chat: | Z2 Kamar Riko | Full-Body Low-Angle Tracking (hopping left-right!) | `panicRed` | `riko_kaos_1sock` (blue shirt, ONE white sock on left foot!), hopping up & down off-balance typing | Bed edge, scattered laundry, sweat trail | Boing hops + frantic tapping |
+| 16 | 1239–1311 | "Macet banget nih, lampu merah." | Z1 Jalanan | Dramatic Low-Angle Insert (cut to red traffic light towering) | `nightStreet` | Empty calm night road with ONE lone cricket/tumble feel! Huge glowing RED light | Chat overlay: `Riko: "Macet banget nih, lampu merah." ✓✓` | Sent ping + single lonely car horn far away |
+| 17 | 1311–1402 | Lima menit kemudian, baru manasin motor di teras, | Z4 Teras RT 04 | Wide Establishing (flash cut! porch + scooter idling) | `terasNight` | `riko_helm` (red helmet crooked, blue shirt) kicking/revving scooter on tiled porch | Sign **`GANG RT 04`** clearly readable behind, warm terrace bulb, exhaust puffs | Scooter starter crank + put-put engine idle |
+| 18 | 1402–1512 | dia nekat kirim update: "Aman, udah kelihatan warkopnya." | Z4 Teras RT 04 | OTS / Medium Tight (from behind scooter rear, NOT blocking face!) | `terasNight` | `riko_helm` smug nervous grin typing with one hand, revving with other | Chat overlay: `Riko: "Aman, udah kelihatan warkopnya." ✓✓`, headlight cone | Engine rev + sent ping |
+| 19 | 1512–1589 | Padahal keluar gang aja belum. | Z4 Teras RT 04 | Wide Pull-Back (craning up past `GANG RT 04` gate!) | `terasNight` | `riko_helm` tiny on porch clearly still stuck behind the closed/open gate inside gang! | Gate, hanging clothes, potted plants, narrow dark alley | Sad trombone wah-wah |
+| 20 | 1589–1728 | Sampai warkop, Riko lari ngos-ngosan, siap pasang muka melas. | Z5 Warkop (ext→door) | Dynamic Low Tracking (chasing Riko running toward warkop entrance) | `warkopWarm` | `riko_helm` panting hard (`run` bob), then hits pose `melas` (big shiny puppy eyes, hands clasped!) | Warm warkop light spills out onto dark alley, sweat puffs | Panting footsteps + brake screech + tiny violin melas |
+| 21 | 1728–1768 | Tapi pas masuk... | Z5 Warkop (doorway) | Medium Front Push-In (Riko stops dead in doorway!) | `warkopWarm` | `riko_helm` jaw-drop freeze transition (`shock`), hand on doorframe | Music drops sharply into quiet room hum | Door creak / footsteps stop dead |
+| 22 | 1768–1852 | **meja mereka kosong.** *(+ dramatic silence!)* | Z5 Warkop (hero table) | **Slow Tension Push-In (fov 38→29, eerie stillness!)** | `warkopDim` | **EMPTY table!** Two empty wooden stools, lonely coaster & tissue box. Riko tiny blurred silhouette in doorway far? NO — pure empty table hero! | **Total music STOP at f1768!** Faint overhead bulb buzz/hum | **Low dramatic bass sting + silence!** |
+| 23 | 1852–1940 | Riko langsung nge-chat: "Bro, lu di mana?" | Z5 Warkop | Tight Close-Up (Riko panicked face under hanging bulb) | `warkopDim` | `riko_helm` furious/confused `panic`, clutching phone, sweat waterfall | Chat overlay: `Riko: "Bro, lu di mana?" ✓✓` (shaking) | Frantic taps + sharp ping |
+| 24 | 1940–1986 | Dani malah video call. Di layar, | Z5 Warkop | Medium Front Pull-Out with Incoming Call Overlay | `warkopDim` | `riko_helm` stunned squinting at buzzing phone | Bold UI overlay: `Dani • Panggilan Video Masuk...` + pulsing rings | Classic comical ringtone Marimba ×2 + vibrate buzz |
+| 25 | 1986–2152 | dia lagi santai pakai kolor di kasur sambil makan mi—tapi background-nya foto warkop, | Z6 Kamar Dani | **Iconic Video-Call Reveal!** Medium Front → Smooth Pull-Back to reveal crooked taped poster! | `daniRoom` | `dani_reveal` (red kolor, cream singlet, **GREEN helmet**, steaming instant noodle bowl!) ultra-smug chew/grin on bed! | **Crooked printed `WARKOP MAS BUDI` poster taped with visible masking tape (selotip) on wall!** Subtle bottom call-control pills (`flip`, `mute`, `end`) | Comical pop reveal + noodle slurp + chill goofy groove resumes! |
+| 26 | 2152–2203 | kepalanya pakai helm. | Z6 Kamar Dani | Tight Close-Up (tilting slightly up to helmet + tape edge) | `daniRoom` | `dani_reveal` raising eyebrow `smug`, green helmet gleaming, noodles dangling! | Corner tape peeling visibly, poster edge crooked against bedroom wall | Helmet hollow *clink/bonk*! |
+| 27 | 2203–2320 | "Udah di meja nih bro, lagi pesenin kopi lu." | Z6 Kamar Dani | Medium Slow Pull-Back (payoff! holds Dani's smug wink + full taped poster + bed) | `daniRoom` | `dani_reveal` gives cheeky `thumb`/wave + giant smug smile, slurping steamy mi; Riko reaction? (Keep Dani single hero on bed!) | Full bedroom framing: bed, pillow, sandals, tilted taped Warkop poster, noodle steam, bottom call bar | Goofy victory brass stab + final noodle slurp + rimshot! |
+
+**Double check every constraint:**
+- 6 distinct zones? YES (`Z1` Jalanan, `Z2` Kamar Riko, `Z3` Wastafel, `Z4` Teras/Gang RT 04, `Z5` Warkop, `Z6` Kamar Dani).
+- Zero consecutive identical camera angles? YES!
+- Music stops completely at **f1768** (`meja mereka kosong.`)? YES!
+- Burn-in SRT subtitles in safe bottom area? YES (`work/captions.ass`).
+- Riko wardrobe evolution? YES (`riko_kolor` → `riko_kaos_1sock` → `riko_helm`).
+- Dani iconic reveal? YES (red kolor, cream singlet, green helmet, steaming mi bowl, wide smug grin, crooked selotip-taped Warkop poster!).
+- Zero obstructions (handlebars never block face, chat bubbles in top safe zone above head / beside, subtitles in bottom safe zone below call buttons)? YES — we will verify EVERY single shot in `stills/sheet_all.jpg`!
