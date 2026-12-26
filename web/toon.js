@@ -1156,13 +1156,13 @@ export const indoChar = (p, key, opts = {}) => {
     expr = "neutral", blink = 0, look = 0, facing = 0, seed = 3,
     L = "hang", R = "hang", tilt = 0, headTilt = 0, bob = 0, step = 0,
     propL = null, propR = null, spray = 0, mouthFoam = false,
-    helmetTilt = 0, strapFlap = 0, hop = 0, lie = false, f = 0,
+    helmetTilt = 0, strapFlap = 0, hop = 0, lie = false, sit = false, f = 0,
     light = rad(-120), rim = null, sil = false,
   } = opts;
   const lid = lidOf(blink);
   const skin = sil ? "#12101a" : O.skin;
   const H = headBlob(seed, 118, facing), W = 2 * H.a, HH = 2 * H.b, u = W / 100;
-  const torsoL = 1.05, legsL = 1.32, sole = 975;
+  const torsoL = 1.05, legsL = sit ? 0.56 : 1.32, sole = 975;
   const torsoBot = sole - legsL * HH - bob * HH - hop * 85, chin = torsoBot - torsoL * HH, hc = chin - H.b, hipY = torsoBot - 0.12 * HH;
   const thick = thickAngle(light), ow = 5.2 * u, cx = 300;
   const shirtCol = sil ? "#12101a" : O.shirt;
@@ -1174,6 +1174,23 @@ export const indoChar = (p, key, opts = {}) => {
 
   // ---- legs ----
   for (const side of [-1, 1]) {
+    if (sit) {
+      // Natural seated bent legs tucked outward/downward on bed or scooter seat
+      const hx = cx + side * 18 * u;
+      const kx = cx + side * 46 * u, ky = hipY + 0.24 * HH;
+      const fx = cx + side * 34 * u, fy = hipY + 0.56 * HH;
+      p.stroke(curve([hx, hipY], [kx, ky], [fx, fy]), 6.8 * u + 2.8, INK);
+      p.stroke(curve([hx, hipY], [kx, ky], [fx, fy]), 6.8 * u, legCol);
+      if (O.socks === "shoes") {
+        p.stroke([[fx - 6 * u * side, fy], [fx + 14 * u * side, fy]], 9.5 * u + 3, INK);
+        p.stroke([[fx - 6 * u * side, fy], [fx + 14 * u * side, fy]], 9.5 * u, "#2a2e38");
+        p.stroke([[fx - 6 * u * side, fy + 4 * u], [fx + 14 * u * side, fy + 4 * u]], 2.8 * u, "#f4f4f4");
+      } else {
+        p.stroke([[fx - 4 * u * side, fy], [fx + 12 * u * side, fy]], 7.5 * u + 2.6, INK);
+        p.stroke([[fx - 4 * u * side, fy], [fx + 12 * u * side, fy]], 7.5 * u, skin);
+      }
+      continue;
+    }
     const up = Math.max(0, Math.sin(Math.PI * 2 * (step + (side > 0 ? 0.5 : 0)))) * 38 * (step ? 1 : 0);
     const hopRaise = hop && side > 0 ? 78 * hop : 0; // raise right leg when hopping with ONE sock!
     const hx = cx + side * 16 * u, fx = cx + side * (22 * u + (hopRaise ? 16 * u : 0)), fy = sole - 6 * u - up - hopRaise;
@@ -1210,7 +1227,7 @@ export const indoChar = (p, key, opts = {}) => {
     const s = S(side), X = (k) => tcx + side * (T.a * 1.1 + k * u);
     switch (pose) {
       case "phone": return { pts: [s, [X(12), s[1] + 0.36 * HH], [tcx + side * 0.35 * T.a, chin + 0.48 * HH]], front: true };
-      case "brush": return { pts: [s, [X(20), s[1] + 0.14 * HH], [cx + side * 12 * u, hc + 22 * u]], front: true };
+      case "brush": return { pts: [s, [X(26), s[1] + 0.1 * HH], [cx + side * 46 * u, hc + 28 * u]], front: true };
       case "spray": return { pts: [s, [X(26), s[1] + 0.08 * HH], [cx + side * 42 * u, hc + 32 * u]], front: true };
       case "bowl": return { pts: [s, [X(10), s[1] + 0.42 * HH], [tcx + side * 0.12 * T.a, chin + 0.62 * HH]], front: true };
       case "melas": return { pts: [s, [X(4), s[1] + 0.35 * HH], [tcx + side * 0.08 * T.a, chin + 0.52 * HH]], front: true };
@@ -1277,8 +1294,6 @@ export const indoChar = (p, key, opts = {}) => {
   // Hand props in front
   if (propL === "phone") drawPhone(p, arms[0].pts[2][0], arms[0].pts[2][1], u, true, -10);
   if (propR === "phone") drawPhone(p, arms[1].pts[2][0], arms[1].pts[2][1], u, true, 10);
-  if (propL === "brush") drawToothbrush(p, arms[0].pts[2][0], arms[0].pts[2][1], u, f * 0.8);
-  if (propR === "brush") drawToothbrush(p, arms[1].pts[2][0], arms[1].pts[2][1], u, f * 0.8);
   if (propL === "perfume") drawPerfume(p, arms[0].pts[2][0], arms[0].pts[2][1], u, spray);
   if (propR === "perfume") drawPerfume(p, arms[1].pts[2][0], arms[1].pts[2][1], u, spray);
   if (propL === "bowl") drawNoodleBowl(p, arms[0].pts[2][0] + 18 * u, arms[0].pts[2][1] - 4 * u, u, f);
@@ -1315,6 +1330,14 @@ export const indoChar = (p, key, opts = {}) => {
     }
   }
   p.rot = null;
+  // Draw toothbrush ON TOP of head & mouthFoam so it is 100% clearly visible!
+  if (propR === "brush") {
+    const [bx, by] = arms[1].pts[2];
+    const g = p.g; g.save(); g.translate(bx, by); g.scale(-1, 1);
+    drawToothbrush(p, 0, 0, u, f * 0.85);
+    g.restore();
+  }
+  if (propL === "brush") drawToothbrush(p, arms[0].pts[2][0], arms[0].pts[2][1], u, f * 0.85);
 };
 
 // ---------- Comedy FX Cards ----------

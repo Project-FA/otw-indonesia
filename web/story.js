@@ -81,16 +81,16 @@ export const camAt = (f) => {
         { f: 125, pos: [-0.6, 2.5, 1.8], look: [-0.15, 5.1, -6.5], fov: 38, roll: 1.5, ease: 'smooth' },
       ], f);
       break;
-    case 2: // Z2 Kamar Riko — medium push-in startling reveal
+    case 2: // Z2 Kamar Riko — medium push-in startling reveal (seated on bed, full calendar visible)
       c = camFromKeys([
-        { f: 125, pos: [61.2, 2.25, 2.4], look: [58.9, 1.75, -1.6], fov: 42 },
-        { f: 205, pos: [60.2, 2.05, 1.3], look: [58.8, 1.85, -1.6], fov: 36, roll: -2, ease: 'easeOut' },
+        { f: 125, pos: [61.2, 2.05, 3.0], look: [59.1, 1.55, -1.6], fov: 46 },
+        { f: 205, pos: [60.2, 1.92, 2.1], look: [59.0, 1.58, -1.6], fov: 41, roll: -1.5, ease: 'easeOut' },
       ], f, { kicks: [{ f: 140, a: 0.25 }] });
       break;
     case 3: // Z2 Tight CU panic realization
       c = camFromKeys([
-        { f: 205, pos: [59.35, 2.18, 0.95], look: [58.75, 2.08, -1.6], fov: 36, roll: -2.5 },
-        { f: 276, pos: [59.1,  2.22, 0.62], look: [58.75, 2.10, -1.6], fov: 33, roll: 2.0, ease: 'smooth' },
+        { f: 205, pos: [59.35, 1.98, 1.35], look: [58.85, 1.72, -1.6], fov: 40, roll: -2.0 },
+        { f: 276, pos: [59.1,  2.02, 1.05], look: [58.85, 1.75, -1.6], fov: 37, roll: 1.5, ease: 'smooth' },
       ], f);
       break;
     case 4: // Z2 Insert CU wall clock 19:00 + calendar
@@ -99,10 +99,10 @@ export const camAt = (f) => {
         { f: 338, pos: [61.05, 2.72, -0.15], look: [61.15, 2.72, -3.72], fov: 36, roll: 1.0, ease: 'easeOut' },
       ], f);
       break;
-    case 5: // Z5 Warkop — warm outside-in establishing glide!
+    case 5: // Z5 Warkop — warm outside-in establishing glide (full signboard fits 9:16!)
       c = camFromKeys([
-        { f: 338, pos: [1.5, 2.55, -59.5], look: [0, 2.1, -80.0], fov: 50 },
-        { f: 418, pos: [-0.4, 2.25, -63.8], look: [0, 2.0, -80.5], fov: 46, ease: 'smooth' },
+        { f: 338, pos: [1.2, 2.5, -55.5], look: [0, 2.15, -80.0], fov: 50 },
+        { f: 418, pos: [-0.4, 2.25, -59.2], look: [0, 2.05, -80.5], fov: 46, ease: 'smooth' },
       ], f);
       break;
     case 6: // Z2 OTS carefree scrolling phone
@@ -149,16 +149,16 @@ export const camAt = (f) => {
         { f: 986, pos: [59.5, 1.12, 2.5], look: [60.0, 1.32, -1.0], fov: 45, roll: -3.5, ease: 'smooth' },
       ], f, { kicks: [{ f: 918, a: 0.35 }, { f: 946, a: 0.25 }] });
       break;
-    case 13: // Z3 Wastafel — side-3/4 energetic toothbrush chaos
+    case 13: // Z3 Wastafel — centered upper-mid framing (no huge empty wall, subtitle clear below!)
       c = camFromKeys([
-        { f: 986,  pos: [122.4, 2.05, 1.6], look: [119.7, 1.55, -2.0], fov: 44, roll: 2 },
-        { f: 1060, pos: [121.3, 1.9,  0.9], look: [119.8, 1.62, -1.8], fov: 39, roll: -2.5, ease: 'smooth' },
+        { f: 986,  pos: [121.8, 1.55, 1.95], look: [119.75, 1.28, -1.4], fov: 42, roll: 1.5 },
+        { f: 1060, pos: [121.0, 1.48, 1.35], look: [119.78, 1.32, -1.4], fov: 38, roll: -1.5, ease: 'smooth' },
       ], f, { kicks: [{ f: 1010, a: 0.22 }] });
       break;
-    case 14: // Z3 Tight CU perfume spray x5!
+    case 14: // Z3 Tight CU perfume spray x5 (centered!)
       c = camFromKeys([
-        { f: 1060, pos: [118.7, 1.85, 1.25], look: [119.8, 1.52, -1.5], fov: 40, roll: -2.5 },
-        { f: 1144, pos: [119.1, 1.82, 0.85], look: [119.8, 1.55, -1.5], fov: 36, roll: 2.5, ease: 'easeOut' },
+        { f: 1060, pos: [118.9, 1.62, 1.65], look: [119.78, 1.38, -1.35], fov: 40, roll: -2.0 },
+        { f: 1144, pos: [119.2, 1.60, 1.25], look: [119.78, 1.40, -1.35], fov: 36, roll: 2.0, ease: 'easeOut' },
       ], f, { kicks: [
         { f: 1068, a: 0.18 }, { f: 1082, a: 0.18 }, { f: 1096, a: 0.18 }, { f: 1110, a: 0.18 }, { f: 1124, a: 0.22 },
       ] });
@@ -193,23 +193,23 @@ export const camAt = (f) => {
         { f: 1589, pos: [-58.0, 3.85, 11.4], look: [-60.0, 2.0, 0.5], fov: 50, ease: 'easeOut' },
       ], f);
       break;
-    case 20: // Z5 Warkop running entrance -> melas puppy eyes!
+    case 20: // Z5 Warkop running entrance -> melas puppy eyes (full sign margin!)
       c = camFromKeys([
-        { f: 1589, pos: [2.2, 1.55, -69.5], look: [0, 1.35, -75.0], fov: 44, roll: -2 },
-        { f: 1670, pos: [1.1, 1.65, -71.8], look: [0, 1.45, -75.8], fov: 38, roll: 1.5, ease: 'smooth' },
-        { f: 1728, pos: [-0.4, 1.78, -73.0], look: [0, 1.58, -76.2], fov: 34, roll: 0, ease: 'easeOut' },
+        { f: 1589, pos: [1.8, 1.6, -68.5], look: [0, 1.55, -76.5], fov: 48, roll: -1.5 },
+        { f: 1670, pos: [0.9, 1.68, -70.6], look: [0, 1.58, -77.5], fov: 44, roll: 1.0, ease: 'smooth' },
+        { f: 1728, pos: [-0.3, 1.72, -71.5], look: [0, 1.62, -78.0], fov: 42, roll: 0, ease: 'easeOut' },
       ], f, { kicks: [{ f: 1665, a: 0.2 }] });
       break;
     case 21: // Z5 Doorway stop dead "Tapi pas masuk..."
       c = camFromKeys([
-        { f: 1728, pos: [0.6, 1.88, -72.2], look: [0.0, 1.48, -76.8], fov: 46 },
-        { f: 1768, pos: [0.3, 1.82, -73.0], look: [0.0, 1.42, -77.2], fov: 42, ease: 'smooth' },
+        { f: 1728, pos: [0.5, 1.88, -70.6], look: [0.0, 1.58, -78.5], fov: 50 },
+        { f: 1768, pos: [0.25, 1.84, -71.5], look: [0.0, 1.52, -78.8], fov: 47, ease: 'smooth' },
       ], f);
       break;
     case 22: // *** TWIST 1: "MEJA MEREKA KOSONG." — slow eerie tension push-in showing BOTH empty stools! ***
       c = camFromKeys([
-        { f: 1768, pos: [0.35, 2.08, -72.6], look: [0, 0.92, -79.3], fov: 46, roll: -0.6 },
-        { f: 1852, pos: [0.1,  1.82, -74.5], look: [0, 0.85, -79.3], fov: 38, roll: 0.4, ease: 'smooth' },
+        { f: 1768, pos: [0.35, 2.08, -70.8], look: [0, 1.05, -79.3], fov: 50, roll: -0.5 },
+        { f: 1852, pos: [0.1,  1.86, -73.0], look: [0, 0.95, -79.3], fov: 43, roll: 0.3, ease: 'smooth' },
       ], f, { kicks: [{ f: 1769, a: 0.28 }] });
       break;
     case 23: // Z5 Tight CU panicked Riko clutching phone under dim warkop bulb
@@ -263,11 +263,11 @@ export const actorsAt = (f, T) => {
   const idD = idle(f, 19);
   const list = [];
 
-  // Zone 2 — Kamar Riko (bed top at y=0.68, floor at y=0)
+  // Zone 2 — Kamar Riko (seated naturally on bed top y=0.68!)
   if ([2, 3, 6, 7, 8, 9, 10].includes(S.id)) {
-    let expr = 'smug', L = 'hang', R = 'phone', propR = 'phone', tilt = id.tilt, headTilt = id.headTilt, lie = false, y = 0.62;
+    let expr = 'smug', L = 'hang', R = 'phone', propR = 'phone', tilt = id.tilt, headTilt = id.headTilt, lie = false, y = 0.56;
     if (S.id === 2) { expr = f > 140 ? 'shock_wide' : 'grin_big'; L = f > 140 ? 'cheek' : 'belly'; R = 'phone'; tilt = id.tilt + (f > 140 ? -6 : 0); bl = 0; }
-    if (S.id === 3) { expr = 'panic'; L = 'cheek'; R = 'cheek'; propR = null; tilt = Math.sin(f * 0.9) * 3; headTilt = Math.cos(f * 1.1) * 4; bl = 0; }
+    if (S.id === 3) { expr = 'panic'; L = 'cheek'; R = 'cheek'; propR = null; tilt = Math.sin(f * 0.65) * 3; headTilt = Math.cos(f * 0.8) * 4; bl = 0; }
     if (S.id === 6) { expr = 'smile'; L = 'belly'; R = 'phone'; }
     if (S.id === 7) { expr = 'shock_wide'; L = 'up'; R = 'phone'; headTilt = -6; bl = 0; }
     if (S.id === 8) { expr = 'smug_big'; L = 'phone'; R = 'phone'; propR = 'phone'; headTilt = Math.sin(f * 0.4) * 5; }
@@ -275,12 +275,12 @@ export const actorsAt = (f, T) => {
     if (S.id === 10) { expr = 'sleepy'; L = 'belly'; R = 'phone'; tilt = -8; }
     const key = `rk2_${S.id}_${q(expr)}_${q(bl)}_${q(tilt, 0)}_${Math.floor(f / 3)}`;
     list.push({
-      x: 58.75, y: y + id.bob * 0.6, z: -1.55, s: 0.92, ground: 0.62, blob: true,
+      x: 58.75, y: y + id.bob * 0.6, z: -1.55, s: 0.96, ground: 0.62, blob: true,
       tint: '#fff1d6',
       key,
       draw: (p) => T.indoChar(p, 'riko_kolor', {
         expr, blink: bl, look: S.id === 6 ? 1 : 0, facing: 0.25, seed: 3,
-        L, R, propR, tilt, headTilt, bob: id.bob, lie, f,
+        L, R, propR, tilt, headTilt, bob: id.bob, lie, sit: true, f,
         rim: { color: '#ffcb6b', side: 1, strength: 0.85 },
       }),
     });
@@ -318,13 +318,13 @@ export const actorsAt = (f, T) => {
     });
   }
 
-  // Zone 3 — Wastafel (shots 13 & 14)
+  // Zone 3 — Wastafel (shots 13 & 14) — pulled forward so zero vanity clipping & toothbrush 100% clear!
   if (S.id === 13 || S.id === 14) {
     const isSpray = S.id === 14;
     const sprayCycle = isSpray ? ((f - 1060) % 14) / 14 : 0;
     const isSqueeze = isSpray && sprayCycle < 0.45;
     list.push({
-      x: 119.75, y: 0, z: -1.55, s: 0.98, ground: 0, tint: '#eefaff',
+      x: 119.75, y: 0, z: -1.35, s: 1.0, ground: 0, tint: '#eefaff',
       key: `rk3_${S.id}_${Math.floor(f / 2)}`,
       draw: (p) => T.indoChar(p, 'riko_kolor', {
         expr: isSpray ? (isSqueeze ? 'squint' : 'nervous') : 'pained',
@@ -358,17 +358,16 @@ export const actorsAt = (f, T) => {
     });
   }
 
-  // Zone 4 — Teras & Gang RT 04 (shots 17, 18, 19)
-  // Notice Riko stands slightly behind & taller than the low handlebars so face is 100% CLEAR!
+  // Zone 4 — Teras & Gang RT 04 (shots 17, 18, 19) — seated cleanly on scooter seat!
   if ([17, 18, 19].includes(S.id)) {
-    const rev = S.id === 17 ? Math.sin(f * 0.9) * 0.03 : 0;
+    const rev = S.id === 17 ? Math.sin(f * 0.65) * 0.025 : 0;
     const expr = S.id === 17 ? 'nervous' : (S.id === 18 ? 'smug' : 'deadpan');
     list.push({
-      x: -60.05, y: 0.32 + rev, z: -0.82, s: 1.0, ground: 0, blob: false,
+      x: -60.05, y: 0.56 + rev, z: -0.78, s: 1.0, ground: 0, blob: false,
       tint: '#ffeed6',
       key: `rk4_${S.id}_${Math.floor(f / 3)}`,
       draw: (p) => T.indoChar(p, 'riko_helm', {
-        expr, blink: bl, facing: 0.25, seed: 3,
+        expr, blink: bl, facing: 0.25, seed: 3, sit: true,
         L: S.id === 18 ? 'phone' : 'rev',
         R: S.id === 18 ? 'rev' : 'rev',
         propL: S.id === 18 ? 'phone' : null,

@@ -327,9 +327,9 @@ add(box(11.0, 0.25, 11.2), M.woodDark, 0, 4.4, 0.2, z5, { cast: false });
 add(box(1.9, 4.4, 0.35), M.woodDark, -4.3, 2.2, 4.9, z5);
 add(box(1.9, 4.4, 0.35), M.woodDark, 4.3, 2.2, 4.9, z5);
 add(box(10.8, 1.15, 0.38), M.woodDark, 0, 3.88, 4.9, z5);
-// Crisp non-mirrored Warkop signboards outside AND inside!
-add(new THREE.PlaneGeometry(6.8, 1.45), texBasic(P.signBoard('WARKOP MAS BUDI', 'KOPI • MI • GORENGAN • 24 JAM', '#1d5b47', '#ffdd59', '#faf5e8')), 0, 3.88, 5.15, z5, { cast: false, noInk: true });
-add(new THREE.PlaneGeometry(4.6, 1.15), texBasic(P.signBoard('WARKOP MAS BUDI', 'KOPI • MI • GORENGAN', '#1d5b47', '#ffdd59', '#faf5e8')), 0, 2.95, -4.42, z5, { cast: false, noInk: true });
+// Crisp non-mirrored Warkop signboards outside AND inside (sized cleanly for 9:16 margins)!
+add(new THREE.PlaneGeometry(5.5, 1.18), texBasic(P.signBoard('WARKOP MAS BUDI', 'KOPI • MI • GORENGAN • 24 JAM', '#1d5b47', '#ffdd59', '#faf5e8')), 0, 3.88, 5.15, z5, { cast: false, noInk: true });
+add(new THREE.PlaneGeometry(3.5, 0.88), texBasic(P.signBoard('WARKOP MAS BUDI', 'KOPI • MI • GORENGAN', '#1d5b47', '#ffdd59', '#faf5e8')), 0, 2.95, -4.42, z5, { cast: false, noInk: true });
 
 // Service counter + glass gorengan display + hanging sachet strips!
 add(box(7.8, 1.05, 1.05), M.woodDark, 0, 0.52, -3.55, z5);
