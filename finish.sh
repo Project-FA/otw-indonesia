@@ -27,7 +27,7 @@ fi
 ffmpeg -v error -y -framerate 30 -i frames/f%04d.jpg -i mix.wav \
   "${VF_OPT[@]}" \
   -map 0:v:0 -map 1:a:0 \
-  -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p \
+  -c:v libx264 -preset medium -crf 17 -pix_fmt yuv420p \
   -c:a aac -b:a 192k -shortest -movflags +faststart "$F"
 
 DUR=$(ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 "$F")

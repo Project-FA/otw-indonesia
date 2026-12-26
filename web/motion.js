@@ -32,7 +32,7 @@ export const camFromKeys = (K, f, { creep = 0.0012, kicks = [] } = {}) => {
     } else c = { pos: lerp3(a.pos, b.pos, t), look: lerp3(a.look, b.look, t), fov: lerp(a.fov, b.fov, t), roll: lerp(a.roll || 0, b.roll || 0, t) };
   }
   c.fov *= 1 - creep * Math.max(0, f - K[0].f) * 0.15; // gentle push-in during holds
-  for (const k of kicks) { const d = f - k.f; if (d >= 0 && d < 7) { const s = (d % 2 ? -1 : 1) * k.a * (1 - d / 7); c.look = [c.look[0], c.look[1] + s * 3, c.look[2] + s * 2]; c.roll = (c.roll || 0) + s * 20; } }
+  for (const k of kicks) { const d = f - k.f; if (d >= 0 && d < 7) { const s = (d % 2 ? -1 : 1) * k.a * (1 - d / 7); c.look = [c.look[0], c.look[1] + s * 0.22, c.look[2] + s * 0.12]; c.roll = (c.roll || 0) + s * 2.5; } }
   return c;
 };
 /** Idle life for a card: breathing bob + small sway, deterministic per seed. Use on EVERY on-screen character. */

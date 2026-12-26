@@ -17,30 +17,30 @@ export const LIGHTS = {
 // 27 phrase-locked shots across 6 distinct zones
 export const SHOTS = [
   { id: 1,  a: 0,    b: 125,  light: 'nightStreet', zone: 'Z1', flashIn: 0 },
-  { id: 2,  a: 125,  b: 205,  light: 'roomWarm',    zone: 'Z2', flashIn: 0.85 },
+  { id: 2,  a: 125,  b: 205,  light: 'roomWarm',    zone: 'Z2', flashIn: 0.25 },
   { id: 3,  a: 205,  b: 276,  light: 'roomWarm',    zone: 'Z2', flashIn: 0 },
   { id: 4,  a: 276,  b: 338,  light: 'roomWarm',    zone: 'Z2', flashIn: 0 },
-  { id: 5,  a: 338,  b: 418,  light: 'warkopWarm',  zone: 'Z5', flashIn: 0.78 },
-  { id: 6,  a: 418,  b: 496,  light: 'roomWarm',    zone: 'Z2', flashIn: 0.72 },
+  { id: 5,  a: 338,  b: 418,  light: 'warkopWarm',  zone: 'Z5', flashIn: 0.25 },
+  { id: 6,  a: 418,  b: 496,  light: 'roomWarm',    zone: 'Z2', flashIn: 0.22 },
   { id: 7,  a: 496,  b: 545,  light: 'roomWarm',    zone: 'Z2', flashIn: 0 },
   { id: 8,  a: 545,  b: 618,  light: 'roomWarm',    zone: 'Z2', flashIn: 0 },
   { id: 9,  a: 618,  b: 684,  light: 'roomWarm',    zone: 'Z2', flashIn: 0 },
   { id: 10, a: 684,  b: 797,  light: 'roomWarm',    zone: 'Z2', flashIn: 0 },
   { id: 11, a: 797,  b: 915,  light: 'roomWarm',    zone: 'Z2', flashIn: 0 },
-  { id: 12, a: 915,  b: 986,  light: 'panicRed',    zone: 'Z2', flashIn: 0.92 },
-  { id: 13, a: 986,  b: 1060, light: 'bathPanic',   zone: 'Z3', flashIn: 0.8 },
+  { id: 12, a: 915,  b: 986,  light: 'panicRed',    zone: 'Z2', flashIn: 0.30 },
+  { id: 13, a: 986,  b: 1060, light: 'bathPanic',   zone: 'Z3', flashIn: 0.25 },
   { id: 14, a: 1060, b: 1144, light: 'bathPanic',   zone: 'Z3', flashIn: 0 },
-  { id: 15, a: 1144, b: 1239, light: 'panicRed',    zone: 'Z2', flashIn: 0.85 },
-  { id: 16, a: 1239, b: 1311, light: 'nightStreet', zone: 'Z1', flashIn: 0.72 },
-  { id: 17, a: 1311, b: 1402, light: 'terasNight',  zone: 'Z4', flashIn: 0.85 },
+  { id: 15, a: 1144, b: 1239, light: 'panicRed',    zone: 'Z2', flashIn: 0.28 },
+  { id: 16, a: 1239, b: 1311, light: 'nightStreet', zone: 'Z1', flashIn: 0.22 },
+  { id: 17, a: 1311, b: 1402, light: 'terasNight',  zone: 'Z4', flashIn: 0.25 },
   { id: 18, a: 1402, b: 1512, light: 'terasNight',  zone: 'Z4', flashIn: 0 },
   { id: 19, a: 1512, b: 1589, light: 'terasNight',  zone: 'Z4', flashIn: 0 },
-  { id: 20, a: 1589, b: 1728, light: 'warkopWarm',  zone: 'Z5', flashIn: 0.85 },
+  { id: 20, a: 1589, b: 1728, light: 'warkopWarm',  zone: 'Z5', flashIn: 0.25 },
   { id: 21, a: 1728, b: 1768, light: 'warkopWarm',  zone: 'Z5', flashIn: 0 },
-  { id: 22, a: 1768, b: 1852, light: 'warkopDim',   zone: 'Z5', flashIn: 0.65 },
+  { id: 22, a: 1768, b: 1852, light: 'warkopDim',   zone: 'Z5', flashIn: 0.20 },
   { id: 23, a: 1852, b: 1940, light: 'warkopDim',   zone: 'Z5', flashIn: 0 },
   { id: 24, a: 1940, b: 1986, light: 'warkopDim',   zone: 'Z5', flashIn: 0 },
-  { id: 25, a: 1986, b: 2152, light: 'daniRoom',    zone: 'Z6', flashIn: 0.9 },
+  { id: 25, a: 1986, b: 2152, light: 'daniRoom',    zone: 'Z6', flashIn: 0.28 },
   { id: 26, a: 2152, b: 2203, light: 'daniRoom',    zone: 'Z6', flashIn: 0 },
   { id: 27, a: 2203, b: 2320, light: 'daniRoom',    zone: 'Z6', flashIn: 0 },
 ];
@@ -50,8 +50,11 @@ export const shotAt = (f) => SHOTS.find((s) => f >= s.a && f < s.b) || SHOTS[SHO
 export const lightFor = (S, f) => {
   const base = LIGHTS[S.light];
   if (S.light === 'panicRed') {
-    const strobe = 0.5 + 0.5 * Math.sin(f * 0.72);
-    return { ...base, gain: strobe > 0.55 ? '#ffc4c4' : '#ffeaea' };
+    const p = 0.5 + 0.5 * Math.sin(f * 0.16);
+    const g = Math.round(lerp(205, 238, p));
+    const b = Math.round(lerp(208, 240, p));
+    const hex = '#' + [255, g, b].map((v) => v.toString(16).padStart(2, '0')).join('');
+    return { ...base, gain: hex };
   }
   return base;
 };
@@ -300,15 +303,17 @@ export const actorsAt = (f, T) => {
 
   // Shot 12: FULL PANIC RED MODE!
   if (S.id === 12) {
-    const shake = Math.sin(f * 1.9) * 0.06;
+    const shake = Math.sin(f * 0.55) * 0.04;
+    const p12 = 0.5 + 0.5 * Math.sin(f * 0.16);
+    const gb12 = Math.round(lerp(215, 248, p12)).toString(16).padStart(2, '0');
     list.push({
-      x: 60.0 + shake, y: 0.08 + Math.abs(Math.sin(f * 0.65)) * 0.14, z: -1.0, s: 1.04, ground: 0,
-      tint: (f % 4 < 2) ? '#ffb3b8' : '#ffffff',
+      x: 60.0 + shake, y: 0.08 + Math.abs(Math.sin(f * 0.35)) * 0.12, z: -1.0, s: 1.04, ground: 0,
+      tint: `#ff${gb12}${gb12}`,
       key: `rk12_${Math.floor(f / 2)}`,
       draw: (p) => T.indoChar(p, 'riko_kolor', {
         expr: 'panic', blink: 0, facing: 0, seed: 3,
-        L: 'panic', R: 'panic', tilt: Math.sin(f * 1.4) * 8, headTilt: Math.cos(f * 1.7) * 6,
-        f, rim: { color: '#ff2e3b', side: (f % 2 ? 1 : -1), strength: 1.0 },
+        L: 'panic', R: 'panic', tilt: Math.sin(f * 0.45) * 7, headTilt: Math.cos(f * 0.55) * 5,
+        f, rim: { color: '#ff2e3b', side: 1, strength: 0.9 },
       }),
     });
   }
@@ -342,7 +347,7 @@ export const actorsAt = (f, T) => {
     const hx = 60.2 + Math.sin((f - 1144) * 0.14) * 0.65;
     list.push({
       x: hx, y: hopPh * 0.22, z: -0.9, s: 0.98, ground: 0,
-      tint: (f % 6 < 2) ? '#ffcfd2' : '#fff0e6',
+      tint: '#ffece8',
       key: `rk15_${Math.floor(f / 2)}`,
       draw: (p) => T.indoChar(p, 'riko_kaos_1sock', {
         expr: 'nervous', blink: bl, facing: 0.2, seed: 3,
